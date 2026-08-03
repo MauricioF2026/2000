@@ -20763,7 +20763,259 @@
       ]
     }
   }
-}
+},
+  {
+  "id": "irassharu",
+  "kanji": "いらっしゃる",
+  "furigana": "",
+  "romaji": "irassharu",
+  "definition_es": "estar; venir",
+  "tenses": {
+    "present": {
+      "label": "Present",
+      "forms": [
+        {
+          "kind": "Present Positive Informal",
+          "jp": "いらっしゃる",
+          "furigana": "",
+          "romaji": "irassharu"
+        },
+        {
+          "kind": "Present Positive Formal",
+          "jp": "いらっしゃいます",
+          "furigana": "",
+          "romaji": "irasshaimasu"
+        },
+        {
+          "kind": "Present Negative Informal",
+          "jp": "いらっしゃらない",
+          "furigana": "",
+          "romaji": "irassharanai"
+        },
+        {
+          "kind": "Present Negative Formal",
+          "jp": "いらっしゃいません",
+          "furigana": "",
+          "romaji": "irasshaimasen"
+        }
+      ]
+    },
+    "past": {
+      "label": "Past",
+      "forms": [
+        {
+          "kind": "Past Positive Informal",
+          "jp": "いらっしゃった",
+          "furigana": "",
+          "romaji": "irasshatta"
+        },
+        {
+          "kind": "Past Positive Formal",
+          "jp": "いらっしゃいました",
+          "furigana": "",
+          "romaji": "irasshaimashita"
+        },
+        {
+          "kind": "Past Negative Informal",
+          "jp": "いらっしゃらなかった",
+          "furigana": "",
+          "romaji": "irassharanakatta"
+        },
+        {
+          "kind": "Past Negative Formal",
+          "jp": "いらっしゃいませんでした",
+          "furigana": "",
+          "romaji": "irasshaimasen deshita"
+        }
+      ]
+    },
+    "te": {
+      "label": "-te Form",
+      "forms": [
+        {
+          "kind": "Te Form Positive Informal",
+          "jp": "いらっしゃって",
+          "furigana": "",
+          "romaji": "irasshatte"
+        },
+        {
+          "kind": "Te Form Negative Informal",
+          "jp": "いらっしゃらなくて",
+          "furigana": "",
+          "romaji": "irassharanakute"
+        }
+      ]
+    },
+    "volitional": {
+      "label": "Volitional",
+      "forms": [
+        {
+          "kind": "Volitional Positive Informal",
+          "jp": "いらっしゃろう",
+          "furigana": "",
+          "romaji": "irassharou"
+        },
+        {
+          "kind": "Volitional Positive Formal",
+          "jp": "いらっしゃいましょう",
+          "furigana": "",
+          "romaji": "irasshaimashou"
+        }
+      ]
+    },
+    "potential": {
+      "label": "Potential",
+      "forms": [
+        {
+          "kind": "Potential Positive Informal",
+          "jp": "いらっしゃれる",
+          "furigana": "",
+          "romaji": "irasshareru"
+        },
+        {
+          "kind": "Potential Positive Formal",
+          "jp": "いらっしゃれます",
+          "furigana": "",
+          "romaji": "irassharemasu"
+        },
+        {
+          "kind": "Potential Negative Informal",
+          "jp": "いらっしゃれない",
+          "furigana": "",
+          "romaji": "irassharenai"
+        },
+        {
+          "kind": "Potential Negative Formal",
+          "jp": "いらっしゃれません",
+          "furigana": "",
+          "romaji": "irassharemasen"
+        }
+      ]
+    },
+    "passive": {
+      "label": "Passive",
+      "forms": [
+        {
+          "kind": "Passive Positive Informal",
+          "jp": "いらっしゃられる",
+          "furigana": "",
+          "romaji": "irassharareru"
+        },
+        {
+          "kind": "Passive Positive Formal",
+          "jp": "いらっしゃられます",
+          "furigana": "",
+          "romaji": "irasshararemasu"
+        },
+        {
+          "kind": "Passive Negative Informal",
+          "jp": "いらっしゃられない",
+          "furigana": "",
+          "romaji": "irasshararenai"
+        },
+        {
+          "kind": "Passive Negative Formal",
+          "jp": "いらっしゃられません",
+          "furigana": "",
+          "romaji": "irasshararemasen"
+        }
+      ]
+    },
+    "causative": {
+      "label": "Causative",
+      "forms": [
+        {
+          "kind": "Causative Positive Informal",
+          "jp": "いらっしゃらせる",
+          "furigana": "",
+          "romaji": "irassharaseru"
+        },
+        {
+          "kind": "Causative Positive Formal",
+          "jp": "いらっしゃらせます",
+          "furigana": "",
+          "romaji": "irassharasemasu"
+        },
+        {
+          "kind": "Causative Negative Informal",
+          "jp": "いらっしゃらせない",
+          "furigana": "",
+          "romaji": "irassharasenai"
+        },
+        {
+          "kind": "Causative Negative Formal",
+          "jp": "いらっしゃらせません",
+          "furigana": "",
+          "romaji": "irassharasemasen"
+        }
+      ]
+    },
+    "imperative": {
+      "label": "Imperative",
+      "forms": [
+        {
+          "kind": "Imperative Positive Informal",
+          "jp": "いらっしゃい",
+          "furigana": "",
+          "romaji": "irasshai"
+        },
+        {
+          "kind": "Imperative Positive Formal",
+          "jp": "いらっしゃってください",
+          "furigana": "",
+          "romaji": "irasshatte kudasai"
+        },
+        {
+          "kind": "Imperative Negative Informal",
+          "jp": "いらっしゃるな",
+          "furigana": "",
+          "romaji": "irassharuna"
+        },
+        {
+          "kind": "Imperative Negative Formal",
+          "jp": "いらっしゃらないでください",
+          "furigana": "",
+          "romaji": "irassharanaide kudasai"
+        }
+      ]
+    },
+    "conditional": {
+      "label": "Conditional",
+      "forms": [
+        {
+          "kind": "Conditional Positive Informal",
+          "jp": "いらっしゃれば",
+          "furigana": "",
+          "romaji": "irasshareba"
+        },
+        {
+          "kind": "Conditional Negative Informal",
+          "jp": "いらっしゃなければ",
+          "furigana": "",
+          "romaji": "irasshanakereba"
+        }
+      ]
+    },
+    "conditional_tara": {
+      "label": "Conditional (-tara)",
+      "forms": [
+        {
+          "kind": "Conditional (-tara) Positive Informal",
+          "jp": "いらっしゃったら",
+          "furigana": "",
+          "romaji": "irasshattara"
+        },
+        {
+          "kind": "Conditional (-tara) Negative Informal",
+          "jp": "いらっしゃらなかったら",
+          "furigana": "",
+          "romaji": "irassharanakattara"
+        }
+      ]
+    }
+  }
+},
+
 ]
 
 
