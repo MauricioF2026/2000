@@ -21014,7 +21014,259 @@
       ]
     }
   }
-}
+},
+  {
+  "id": "hokoru",
+  "kanji": "誇",
+  "furigana": "ほこ",
+  "romaji": "hokoru",
+  "definition_es": "gloriarse; enorgullecerse",
+  "tenses": {
+    "present": {
+      "label": "Present",
+      "forms": [
+        {
+          "kind": "Present Positive Informal",
+          "jp": "誇る",
+          "furigana": "ほこ",
+          "romaji": "hokoru"
+        },
+        {
+          "kind": "Present Positive Formal",
+          "jp": "誇ります",
+          "furigana": "ほこ",
+          "romaji": "hokorimasu"
+        },
+        {
+          "kind": "Present Negative Informal",
+          "jp": "誇らない",
+          "furigana": "ほこ",
+          "romaji": "hokoranai"
+        },
+        {
+          "kind": "Present Negative Formal",
+          "jp": "誇りません",
+          "furigana": "ほこ",
+          "romaji": "hokorimasen"
+        }
+      ]
+    },
+    "past": {
+      "label": "Past",
+      "forms": [
+        {
+          "kind": "Past Positive Informal",
+          "jp": "誇った",
+          "furigana": "ほこ",
+          "romaji": "hokotta"
+        },
+        {
+          "kind": "Past Positive Formal",
+          "jp": "誇りました",
+          "furigana": "ほこ",
+          "romaji": "hokorimashita"
+        },
+        {
+          "kind": "Past Negative Informal",
+          "jp": "誇らなかった",
+          "furigana": "ほこ",
+          "romaji": "hokoranakatta"
+        },
+        {
+          "kind": "Past Negative Formal",
+          "jp": "誇りませんでした",
+          "furigana": "ほこ",
+          "romaji": "hokorimasen deshita"
+        }
+      ]
+    },
+    "te": {
+      "label": "-te Form",
+      "forms": [
+        {
+          "kind": "Te Form Positive Informal",
+          "jp": "誇って",
+          "furigana": "ほこ",
+          "romaji": "hokotte"
+        },
+        {
+          "kind": "Te Form Negative Informal",
+          "jp": "誇らなくて",
+          "furigana": "ほこ",
+          "romaji": "hokoranakute"
+        }
+      ]
+    },
+    "volitional": {
+      "label": "Volitional",
+      "forms": [
+        {
+          "kind": "Volitional Positive Informal",
+          "jp": "誇ろう",
+          "furigana": "ほこ",
+          "romaji": "hokorou"
+        },
+        {
+          "kind": "Volitional Positive Formal",
+          "jp": "誇りましょう",
+          "furigana": "ほこ",
+          "romaji": "hokorimashou"
+        }
+      ]
+    },
+    "potential": {
+      "label": "Potential",
+      "forms": [
+        {
+          "kind": "Potential Positive Informal",
+          "jp": "誇れる",
+          "furigana": "ほこ",
+          "romaji": "hokoreru"
+        },
+        {
+          "kind": "Potential Positive Formal",
+          "jp": "誇れます",
+          "furigana": "ほこ",
+          "romaji": "hokoremasu"
+        },
+        {
+          "kind": "Potential Negative Informal",
+          "jp": "誇れない",
+          "furigana": "ほこ",
+          "romaji": "hokorenai"
+        },
+        {
+          "kind": "Potential Negative Formal",
+          "jp": "誇れません",
+          "furigana": "ほこ",
+          "romaji": "hokoremasen"
+        }
+      ]
+    },
+    "passive": {
+      "label": "Passive",
+      "forms": [
+        {
+          "kind": "Passive Positive Informal",
+          "jp": "誇られる",
+          "furigana": "ほこ",
+          "romaji": "hokorareru"
+        },
+        {
+          "kind": "Passive Positive Formal",
+          "jp": "誇られます",
+          "furigana": "ほこ",
+          "romaji": "hokoraremasu"
+        },
+        {
+          "kind": "Passive Negative Informal",
+          "jp": "誇られない",
+          "furigana": "ほこ",
+          "romaji": "hokorarenai"
+        },
+        {
+          "kind": "Passive Negative Formal",
+          "jp": "誇られません",
+          "furigana": "ほこ",
+          "romaji": "hokoraremasen"
+        }
+      ]
+    },
+    "causative": {
+      "label": "Causative",
+      "forms": [
+        {
+          "kind": "Causative Positive Informal",
+          "jp": "誇らせる",
+          "furigana": "ほこ",
+          "romaji": "hokoraseru"
+        },
+        {
+          "kind": "Causative Positive Formal",
+          "jp": "誇らせます",
+          "furigana": "ほこ",
+          "romaji": "hokorasemasu"
+        },
+        {
+          "kind": "Causative Negative Informal",
+          "jp": "誇らせない",
+          "furigana": "ほこ",
+          "romaji": "hokorasenai"
+        },
+        {
+          "kind": "Causative Negative Formal",
+          "jp": "誇らせません",
+          "furigana": "ほこ",
+          "romaji": "hokorasemasen"
+        }
+      ]
+    },
+    "imperative": {
+      "label": "Imperative",
+      "forms": [
+        {
+          "kind": "Imperative Positive Informal",
+          "jp": "誇れ",
+          "furigana": "ほこ",
+          "romaji": "hokore"
+        },
+        {
+          "kind": "Imperative Positive Formal",
+          "jp": "誇ってください",
+          "furigana": "ほこ",
+          "romaji": "hokotte kudasai"
+        },
+        {
+          "kind": "Imperative Negative Informal",
+          "jp": "誇るな",
+          "furigana": "ほこ",
+          "romaji": "hokoruna"
+        },
+        {
+          "kind": "Imperative Negative Formal",
+          "jp": "誇らないでください",
+          "furigana": "ほこ",
+          "romaji": "hokoranaide kudasai"
+        }
+      ]
+    },
+    "conditional": {
+      "label": "Conditional",
+      "forms": [
+        {
+          "kind": "Conditional Positive Informal",
+          "jp": "誇れば",
+          "furigana": "ほこ",
+          "romaji": "hokoreba"
+        },
+        {
+          "kind": "Conditional Negative Informal",
+          "jp": "誇れなければ",
+          "furigana": "ほこ",
+          "romaji": "hokorenakereba"
+        }
+      ]
+    },
+    "conditional_tara": {
+      "label": "Conditional (-tara)",
+      "forms": [
+        {
+          "kind": "Conditional (-tara) Positive Informal",
+          "jp": "誇ったら",
+          "furigana": "ほこ",
+          "romaji": "hokottara"
+        },
+        {
+          "kind": "Conditional (-tara) Negative Informal",
+          "jp": "誇らなかったら",
+          "furigana": "ほこ",
+          "romaji": "hokoranakattara"
+        }
+      ]
+    }
+  }
+},
+
 
 ]
 
